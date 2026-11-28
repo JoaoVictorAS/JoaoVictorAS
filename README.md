@@ -28,7 +28,7 @@ Sou apaixonado por tecnologia, robótica e engenharia. Gosto de transformar idei
 - 🤖 Participante de projetos de robótica competitiva
 - 🏆 Conquistei uma vaga para o Mundial de Robótica em Houston, Texas
 - 💻 Programação em Java e Python
-- - 🌎 Inglês intermediário
+- 🌎 Inglês intermediário
 - ⚙️ Desenvolvimento de sistemas para robôs FRC e FLL
 - 🔌 Experiência com Arduino, sensores e sistemas embarcados
 - 🧠 Interesse em controle de movimento, PID e navegação autônoma
